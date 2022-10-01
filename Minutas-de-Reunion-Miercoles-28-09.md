@@ -1,0 +1,3 @@
+el profesor eligio el proyecto de hacer una pagina de una Óptica, se estblecieron las US en un principio en 18, se repartieron para hacer 2 US entre cada integrante del grupo, se eligio el Scrum Master que sería Tatiana Urbina, y Mario Guerra colaboraría en GitHub, Yo Mariano Delfino, transcribiria en la Wiki lo que se hable en cada reunion, siempre pudiendo colaborar cualquier integrante del grupo en cualquier tarea, se comenzaron a transcribir las US en GitHub quedando establecidas como Sprint 0 
+![foto 28 09](https://user-images.githubusercontent.com/89482823/193375500-67287ca0-0adf-4144-b245-3a979fdf7a9e.png)
+NOTA: Tatiana Urbina estuvo presente en la reunion, pero al momento de realizar la captura no se pudo volver a conectar

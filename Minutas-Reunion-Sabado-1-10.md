@@ -1,0 +1,2 @@
+En esta reunion definimos las US que quedaban por realizar, reasignando 1 mas para cada uno de los que estuvieron haciendolas, tambien definimos que dentro de las History Users asignemos las TK. Leandro Foreste haría la documentación IEE-830, dejamos hasta el domingo 2/10 para completar todo lo solicitado dejando la documentacion para el lunes 3/10 
+![1 10 foto](https://user-images.githubusercontent.com/89482823/193408039-1a16f785-2a77-42f3-9d05-d2fd91ec6030.png)

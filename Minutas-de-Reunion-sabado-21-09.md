@@ -1,0 +1,1 @@
+nos Encontramos vía zoom para establecer que proyectos se podrian realizar, y ponernos en corriente sobre los temas que fueron tratados en las asignaturas de proyecto integrador. De la cual surgio que establescamos ideas para el proyecto para presentar a votacion![imagen reunion](https://drive.google.com/drive/u/0/folders/1hULlhcuT_XuaY5viDmxKHCNv7OMwslbG)

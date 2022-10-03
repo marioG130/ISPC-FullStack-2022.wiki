@@ -1,5 +1,5 @@
 Se describen a continuación todos los comandos necesarios para trabajar el en repo grupal,
-para hacerlo via linea de comandos (otra forma es hacerlo via VisualStudio).
+para hacerlo via linea de comandos (otra forma sería hacerlo via VisualStudio).
 
 # 1) Tareas Iniciales
 

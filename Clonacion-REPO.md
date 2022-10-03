@@ -1,0 +1,37 @@
+Se describen a continuación todos los comandos necesarios para trabajar el en repo grupal,
+para hacerlo via linea de comandos (otra forma es hacerlo via VisualStudio).
+
+# 1) Tareas Iniciales
+
+   $ git config -l    
+        para verificar que git está instalado y tiene configurado el usuario correcto
+        
+    $ cd <al directorio base donde se ubica el repo>
+    
+    $ git clone https://github.com/marioG130/ISPC-FullStack-2022.git
+    $ cd ISPC-FullStack-2022
+    $ git branch
+        * main
+    $ git status
+        En la rama main
+        Tu rama está actualizada con 'origin/main'.
+        nada para hacer commit, el árbol de trabajo está limpio
+
+        
+# 2) Realizar cambios
+
+    --> hacer los cambios que se quieran a los archivos
+    --> agregar nuevos archivos (luego git add ...)
+    
+    $ git status
+         Cambios a ser confirmados:
+         ....... verificar que todo esté bien
+         
+    $ git commit -m "...mensaje..."
+
+    
+# 3) Subir a remoto
+
+    $ git push -u origin main    
+        Username for 'https://github.com': ..........
+        Password for 'https://......@github.com':  ... PAT(Personal Access Token) ....

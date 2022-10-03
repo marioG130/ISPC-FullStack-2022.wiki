@@ -35,3 +35,7 @@ para hacerlo via linea de comandos (otra forma es hacerlo via VisualStudio).
     $ git push -u origin main    
         Username for 'https://github.com': ..........
         Password for 'https://......@github.com':  ... PAT(Personal Access Token) ....
+
+Para ver como generar ese token PAT ver https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
+
+

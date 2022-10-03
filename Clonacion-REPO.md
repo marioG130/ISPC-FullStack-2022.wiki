@@ -3,7 +3,7 @@ para hacerlo via linea de comandos (otra forma es hacerlo via VisualStudio).
 
 # 1) Tareas Iniciales
 
-   $ git config -l    
+    $ git config -l    
         para verificar que git está instalado y tiene configurado el usuario correcto
         
     $ cd <al directorio base donde se ubica el repo>

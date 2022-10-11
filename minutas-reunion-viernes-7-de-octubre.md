@@ -1,0 +1,1 @@
+En esta reunion determinamos el comienzo de la realizacion de las tareas del Sprint 1, trajimos ideas como la de las variables en paletas de colores, tamaños de fuentes, etc, y quedamos en reunirnos al otro día para establecer las asignaciones de tareas.

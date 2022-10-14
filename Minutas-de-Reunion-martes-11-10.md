@@ -1,0 +1,2 @@
+Nos encontramos por el canal meet.Jit.su, en el horarios de las 21hs para debatir los avances realizados, se contemplo que ya estaba listo parte de la pagina principal y tambien el formulario de registro, se establecio que se terminaran de realizar la parte central de la pagina de inicio, y el formulario de ingreso, se planteo la duda si teniamos que tener lists la base de datos de la Óptica, quedando como resolucion que se hiciera una diagrama de la misma.
+![reunion 11 10](https://user-images.githubusercontent.com/89482823/195739836-13b2e8e4-9d97-4d1a-a1f8-411663667c3a.png)

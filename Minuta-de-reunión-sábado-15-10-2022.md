@@ -4,7 +4,7 @@ Se discutió y acordó la estructura de directorios que sería utilizada en el "
 Como Mariano habia comenzado la realización de un diagrama DER en MySQL Workbench, se acordó que el mismo será portado por Mario a StarUML.
 
 ## 2) Sobre el frontend:
-Se analizaron los avances en el desarrollo de las paginas, y los ultimos errores corregidos. Se vio la necesidad que el centro de la pagina principal (imagen fija hecha por Noelia) sea en realidad un div que admita un comportamiento responsive, de lo cual se encargará Leandro.
+Se analizaron los avances en el desarrollo de las paginas, y los ultimos errores corregidos. Se vio la necesidad que el centro de la pagina principal (imagen fija hecha por Noelia) sea en realidad un div que admita un comportamiento responsive, de lo cual se encargará Leandro. Se vio que en la página pricipal falta el logo de la Optica, trabajo que será completado por Tatiana.
 
 ## 3) Sobre las issues:
 Se discutió la necesidad de que todos los trabajos sean sobre las issues del SPRINT1, por lo que se realizó un ordenamiento, llevando varias de esas issues al SPRINT2, y logrando la asignación de al menos un responsable en todas las issues del SPRINT1. Se acordó que si alguno quiere trabajar en una issue que no esté todavía presente, que simplemente se la auto-asigne y la coloque como dentro del SPRINT1.

@@ -8,4 +8,5 @@ se asigno las tareas pendientes para la finalizacion del sprint 1
 se dara progresión a lo ya realizado en parte en el sprint 1, quedamos en ver lo solicitado desmenuzadamente para poder cumplimentar todo lo pedido por los profesores, así poder realizar lo solicitado
 
 ![reunion 22 10](https://user-images.githubusercontent.com/89482823/197343572-6a612873-2024-459e-a2ee-b99965f279b2.png)
-![image](https://user-images.githubusercontent.com/84819160/198015629-23680539-3c4b-407f-953c-498b5935fa1f.png)
+![Retrospective](https://user-images.githubusercontent.com/84819160/198017170-6c6d578a-9a20-4eb1-a739-f5938a28327c.png)
+

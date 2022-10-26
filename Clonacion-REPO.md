@@ -1,5 +1,4 @@
-Se describen a continuación todos los comandos necesarios para trabajar el en repo grupal,
-para hacerlo via linea de comandos (otra forma sería hacerlo via VisualStudio).
+Se describen a continuación todos los comandos necesarios para trabajar el en repo grupal, para hacerlo via linea de comandos (otra forma sería hacerlo via VisualStudio). Las instrucciones son para trabajar modificando la rama principal "main". Sin embargo, desde el comienzo del SPRINT2 se decide trabajar en ramas separadas generadas desde las issues para luego hacer "merge" a la rama principal.
 
 # 1) Tareas Iniciales
 

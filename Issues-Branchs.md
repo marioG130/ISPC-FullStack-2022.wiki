@@ -57,11 +57,13 @@ Se suben los cambios al repo (se puede subir mas de un commit)
 
 # 4) Hacer el merge con la rama principal "main"
 
-Entar el [repo en Github](https://github.com/marioG130/ISPC-FullStack-2022) al tercer enlace superior "Pull requests". 
+Entar al [repo en Github](https://github.com/marioG130/ISPC-FullStack-2022) al enlace donde está la [cantidad de branchs](https://github.com/marioG130/ISPC-FullStack-2022/branches), y debe aparecer la rama particular (aparece dos veces, como una rama mia y como una rama activa). Apretar el botón "New pull request" en cualquiera de esas dos. Nos pasará a una pantalla donde el título es lo mismo que pusimos en el commit (se puede editar, pero mejor dejarlo asi), se pueden agregar comentarios a este pull-request, y apretar el botón "Create pull request".
 
+Entar al [repo en Github](https://github.com/marioG130/ISPC-FullStack-2022) al tercer enlace superior "Pull requests". Debe aparecer este nuevo "pull request" con el título del commit, entrar al mismo. Debe verse el mensaje "This branch has no conflicts with the base branch" (sino consultar al grupo). Si todo esta bien apretar el botón "Merge pull request". Luego el boton "Confirm merge", y debe terminar con el mensaje "Pull request successfully merged and closed".
 
+El pull request fue cerrado, se pueden ver todos los [pull request cerrados](https://github.com/marioG130/ISPC-FullStack-2022/pulls?q=is:pr+is:closed) En esa vista se pueden ver las "linked issue", y se va a esa issue, en "Development" se ve el pull-request con su nombre. Cada vez que se hace esto GitHub cierra la issue, si se quisiera seguir trabajando en la misma se le puede hacer un "Reopen". Sin embargo, en el proyecto Kanban sigue estando la issue tal cual estaba, no hay cambios en labels ni status del proyecto.
 
-Finalmente, entar el [repo en Github](https://github.com/marioG130/ISPC-FullStack-2022) al enlace donde está la [cantidad de commits](https://github.com/marioG130/ISPC-FullStack-2022/commits/main) y verificar que con mi usuario aparezcan 2 commits: el primero con los cambios que hice (con el comentario que puse en el commit) y el segundo con el "Merge pull request". 
+Finalmente, entar al [repo en Github](https://github.com/marioG130/ISPC-FullStack-2022) al enlace donde está la [cantidad de commits](https://github.com/marioG130/ISPC-FullStack-2022/commits/main) y verificar que con mi usuario aparezcan 2 commits: el primero con los cambios que hice (con el comentario que puse en el commit) y el segundo con el "Merge pull request". 
 
 
 # 5) Para que nos quede bien en nuestra computadora local:

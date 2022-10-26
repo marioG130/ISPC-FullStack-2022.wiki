@@ -18,10 +18,13 @@ para hacerlo via linea de comandos (otra forma sería hacerlo via VisualStudio).
         nada para hacer commit, el árbol de trabajo está limpio
 
         
-# 2) Realizar cambios
+# 2) Realizar cambios en rama principal "main"
 
     --> hacer los cambios que se quieran a los archivos
     --> agregar nuevos archivos (luego git add ...)
+    --> git mv viejo-nombre nuevo-nombre                             <-- para cambiar nombre archivos
+    --> git mv vieja-ubicacion-relativa nueva-ubicacion-relativa     <-- para mover archivos de lugar
+    --> git add -A                                                   <-- incorpora todos los cambios, nuevos, borrados
     
     $ git status
          Cambios a ser confirmados:
@@ -30,7 +33,7 @@ para hacerlo via linea de comandos (otra forma sería hacerlo via VisualStudio).
     $ git commit -m "...mensaje..."
 
     
-# 3) Subir a remoto
+# 3) Subir a remoto en rama principal "main"
 
     $ git push -u origin main    
         Username for 'https://github.com': ..........

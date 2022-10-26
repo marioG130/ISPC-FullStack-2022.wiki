@@ -5,7 +5,7 @@ Al momento de buscar las issues conviene hacerlo desde la vista del proyecto, em
 
 # 2) Ingresar a la issue elgida
 
-Para ello hacer click en la issue del proyecto, ahi muestra un resumen, ir al link de la derecha "Open in new tab" y abrirá la issue completa en una neuva pestaña. En la issue, en el panel lateral, en "Development" hacer click en "Create a branch". Ahi propone un nomnbre automático, por ejemplo **Branch name = 56-tk03-2-estructura-general**, si se lo modifica no tocar la primera parte (el numero de issue para GitHub y el numero de issue para nosotros). Luego en **Repo destination = marioG130/ISPC-FullStack-2022** y hacer click en **[x] Checkout locally**, finalmente apretar el botón "Create branch". En ese momento se habrá creado una nueva rama para hacer los cambios deseados.
+Para ello hacer click en la issue del proyecto, ahi muestra un resumen, ir al link de la derecha "Open in new tab" y abrirá la issue completa en una nueva pestaña. En la issue, en el panel lateral, en "Development" hacer click en "Create a branch". Ahi propone un nomnbre automático, por ejemplo **Branch name = 56-tk03-2-estructura-general**, si se lo modifica no tocar la primera parte (el numero de issue para GitHub y el numero de issue para nosotros). Luego en **Repo destination = marioG130/ISPC-FullStack-2022** y hacer click en **[x] Checkout locally**, finalmente apretar el botón "Create branch". En ese momento se habrá creado una nueva rama para hacer los cambios deseados.
 
 # 3) Trabajar sobre la rama
 

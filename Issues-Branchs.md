@@ -9,7 +9,7 @@ Para ello hacer click en la issue del proyecto, ahi muestra un resumen, ir al li
 
 # 3) Trabajar sobre la rama
 
-A continuación se describen los comandos para trabajar en consola. Cuando se empieza a trabajar en la issue es importante estar ubicados en la rama principal y hacer un **pull** antes de pasarse a la rama particular. Si se vuelve a trabajar otro dia en el mismo tema, antes de subir los cambios, igualmente conviene volver a traer la "main" por las dudas otro compañero haya hecho cambios que afecten en lo que estoy trabajando.
+A continuación se describen los comandos para trabajar en consola local en nuestras computadoras. Cuando se empieza a trabajar en la issue es importante estar ubicados en la rama principal y hacer un **pull** antes de pasarse a la rama particular. Si se vuelve a trabajar otro dia en el mismo tema, antes de subir los cambios, igualmente conviene volver a traer la "main" por las dudas otro compañero haya hecho cambios que afecten en lo que estoy trabajando.
 
     $ cd <al directorio base donde se ubica el repo>
     $ git checkout main

@@ -64,9 +64,9 @@ Entar al [repo en Github](https://github.com/marioG130/ISPC-FullStack-2022) al t
 
 El pull request fue cerrado, se pueden ver todos los [pull request cerrados](https://github.com/marioG130/ISPC-FullStack-2022/pulls?q=is:pr+is:closed). En esa vista se pueden ver las "linked issue" en la columna "Reviews", y si se va a esa issue, en "Development" se ve el pull-request con su nombre. Cada vez que se hace esto GitHub cierra la issue, si se quisiera seguir trabajando en la misma se le puede hacer un "Reopen". Sin embargo, en el proyecto Kanban sigue estando la issue tal cual estaba, no hay cambios en labels ni status del proyecto.
 
-Para verificar que todos esté bien, entar al [repo en Github](https://github.com/marioG130/ISPC-FullStack-2022) al enlace donde está la [cantidad de commits](https://github.com/marioG130/ISPC-FullStack-2022/commits/main) y verificar que con mi usuario aparezcan 2 commits: el primero con los cambios que hice (con el comentario que puse en el commit) y el ultimo con el "Merge pull request". 
+Para verificar que todo esté bien, entar al [repo en Github](https://github.com/marioG130/ISPC-FullStack-2022) al enlace donde está la [cantidad de commits](https://github.com/marioG130/ISPC-FullStack-2022/commits/main) y verificar que con mi usuario aparezcan 2 commits: el primero con los cambios que hice (con el comentario que puse en el commit) y el ultimo con el "Merge pull request". 
 
-Finalmente, la rama que usé se puede opcionalmente borrar (si no voy a trabajar mas en esa issue). Para hacerlo, ir al enlace de las [ramas](https://github.com/marioG130/ISPC-FullStack-2022/branches) y apretar el ultimo iconito de Trash. Alternativamente, se puede entrar en el pull-request (cerrado) que cooresponde y apretar el botón "Delete branch".
+Finalmente, la rama que usé se puede opcionalmente borrar (si no voy a trabajar mas en esa issue). Para hacerlo, ir al enlace de las [ramas](https://github.com/marioG130/ISPC-FullStack-2022/branches) y apretar el ultimo iconito de Trash. Alternativamente, se puede entrar en el pull-request (cerrado) que corresponde y apretar el botón "Delete branch".
 
 
 # 5) Actualizar la rama principal en local
@@ -75,5 +75,5 @@ Al final, para que nos quede bien en nuestra computadora local:
 
     $ cd <al directorio base donde se ubica el repo>
     $ git checkout main
-    $ git pull                <-- debe traer los 2 commits del merge
+    $ git pull                <-- debe traer los 2 ultimos commits (lo que hice y el merge)
     $ git status

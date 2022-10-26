@@ -24,7 +24,7 @@ para hacerlo via linea de comandos (otra forma sería hacerlo via VisualStudio).
     --> agregar nuevos archivos (luego git add ...)
     --> git mv viejo-nombre nuevo-nombre                             <-- para cambiar nombre archivos
     --> git mv vieja-ubicacion-relativa nueva-ubicacion-relativa     <-- para mover archivos de lugar
-    --> git add -A                                                   <-- incorpora todos los cambios, nuevos, borrados
+    --> git add -A                                                   <-- incorpora todo: modif., nuevos, borrados
     
     $ git status
          Cambios a ser confirmados:

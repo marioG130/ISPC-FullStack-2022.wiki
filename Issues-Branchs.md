@@ -51,9 +51,10 @@ Se hacen todos los cambios deseados en los archivos:
 
 Se suben los cambios al repo (se puede subir mas de un commit)
 
-  $ git push -u origin 56-tk03-2-estructura-general 
+    $ git push -u origin 56-tk03-2-estructura-general 
         Username for 'https://github.com': ...........
         Password for 'https://......@github.com':  ... PAT(Personal Access Token) ....
+
 
 # 4) Hacer el merge con la rama principal "main"
 

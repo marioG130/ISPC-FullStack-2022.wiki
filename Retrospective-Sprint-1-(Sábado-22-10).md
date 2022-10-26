@@ -1,5 +1,5 @@
 # Sobre manejo de las issues:
-se establecio que las issues se resolveran creando una nueva rama(branch) para cada tarea asignada, el nombre de la rama lo generara automaticamente github con el nombre mismo de la tarea, una vez resuelta se hara un pull request para que quede asociado con la tarea, esto para que cada tarea se vea reflejada en los commits realizados, cuando se termine de realizar la tarea y se de por finalizada, se procedera a darele cierre a la rama para no quedarnos con demasiadas ramas dentro del repositorio
+se establecio que las issues se resolveran creando una nueva rama(branch) para cada tarea asignada, el nombre de la rama lo generara automaticamente github con el nombre mismo de la tarea, una vez resuelta se hara un pull request para que quede asociado con la tarea, esto para que cada tarea se vea reflejada en los commits realizados, cuando se termine de realizar la tarea y se de por finalizada, se procedera a darele cierre a la rama para no quedarnos con demasiadas ramas dentro del repositorio. Ver las [[instrucciones para trabajar con ISSUES y BRANCHS|Issues-Branchs]].
 
 # sobre el front:
 se asigno las tareas pendientes para la finalizacion del sprint 1

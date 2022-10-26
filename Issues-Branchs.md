@@ -69,7 +69,7 @@ Finalmente, entar al [repo en Github](https://github.com/marioG130/ISPC-FullStac
 
 # 5) Traer la rama principal a local
 
-AL final, para que nos quede bien en nuestra computadora local:
+Al final, para que nos quede bien en nuestra computadora local:
 
     $ cd <al directorio base donde se ubica el repo>
     $ git checkout main

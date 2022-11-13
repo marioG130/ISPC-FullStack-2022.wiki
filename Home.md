@@ -6,6 +6,8 @@ Sitio Web de la "Optica Temiro" operativo en [GitHub Pages](https://mariog130.gi
 
 Sitio Web de la empresa del "Grupo 66" [Group Tech 66](https://grouptech66.mywire.org/)
 
+Video explicativo del trabajo realizado para la ["Optica Temiro"](https://youtu.be/SUk8ZGP8CAg)
+
 [[Instrucciones para clonación inicial del repo|Clonacion-REPO]]
 
 [[Instrucciones para trabajar con ISSUES y BRANCHS|Issues-Branchs]]

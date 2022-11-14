@@ -69,16 +69,16 @@ Para verificar que todo esté bien, entar al [repo en Github](https://github.com
 Finalmente, la rama que usé se puede opcionalmente borrar (si no voy a trabajar mas en esa issue). Para hacerlo, ir al enlace de las [ramas](https://github.com/marioG130/ISPC-FullStack-2022/branches) y apretar el ultimo iconito de Trash. Alternativamente, se puede entrar en el pull-request (cerrado) que corresponde y apretar el botón "Delete branch".
 
 
-# 5) Actualizar la rama principal en local
+# 5) Volver a la rama principal y actualizarla en local
 
-Al final, para que nos quede bien en nuestra computadora local:
+Al final, para que nos quede todo bien en nuestra computadora local:
 
     $ cd <al directorio base donde se ubica el repo>
     $ git checkout main
     $ git pull                <-- debe traer los 2 ultimos commits (lo que hice y el merge)
     $ git status
 
-Opcionalmente puede convenir borrar las ramas de trabajo en local (que ya no se van a usar). Por ejemplo, a continuación hay dos ramas extras en local que ya fueron subidas anteriomente, ahora se borran, y al final solo queda la rama "main":
+Opcionalmente puede convenir borrar las ramas de trabajo local (que ya no se van a usar). Por ejemplo, a continuación hay dos ramas extras en local que ya fueron subidas anteriomente, ahora se borran, y al final solo queda la rama "main":
 
     $ git branch
         43-tk13-3-modelo-bbdd-para-el-historial-de-usuario

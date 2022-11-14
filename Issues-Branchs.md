@@ -77,3 +77,15 @@ Al final, para que nos quede bien en nuestra computadora local:
     $ git checkout main
     $ git pull                <-- debe traer los 2 ultimos commits (lo que hice y el merge)
     $ git status
+
+Opcionalmente puede convenir borrar las ramas de trabajo en local (que ya no se van a usar):
+
+    $ git branch
+        43-tk13-3-modelo-bbdd-para-el-historial-de-usuario
+        56-tk03-2-estructura-general-del-sitio
+        * main
+    $ git branch -d 43-tk13-3-modelo-bbdd-para-el-historial-de-usuario
+    $ git branch -d 56-tk03-2-estructura-general-del-sitio
+    $ git branch
+        * main
+

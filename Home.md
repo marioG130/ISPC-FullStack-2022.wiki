@@ -15,4 +15,4 @@ Video explicativo del trabajo realizado para la ["Optica Temiro"](https://youtu.
 
 [[Instrucciones para trabajar con ISSUES y BRANCHS|Issues-Branchs]]
 
-[[Instrucciones para inicializar la Base de Datos|Init-DB]]
+[[Instrucciones para inicializar la Base de Datos|Inicializar-DataBase]]
